@@ -1,0 +1,78 @@
+name: scrape
+
+on:
+  schedule:
+    # Every 30 min. GitHub may skip runs during high load; cadence is best-effort.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      max_events:
+        description: "Cap events (debug)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "scraper/**"
+      - ".github/workflows/scrape.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Need history so we can amend snapshots without merge conflicts
+          fetch-depth: 1
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: scraper/pyproject.toml
+
+      - name: Install scraper
+        run: pip install -e ./scraper
+
+      - name: Run scraper
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SCRAPER_LOG_LEVEL: INFO
+          SCRAPER_MAX_EVENTS: ${{ inputs.max_events }}
+        run: python -m scraper.src.main
+
+      - name: Stage changes
+        id: stage
+        run: |
+          git add data/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes — skipping commit"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit & push
+        if: steps.stage.outputs.changed == 'true'
+        run: |
+          git config user.name "btw-radar-bot"
+          git config user.email "btw-radar-bot@users.noreply.github.com"
+          git commit -m "data: refresh radar snapshot ($(date -u +%Y-%m-%dT%H:%MZ))"
+          # Retry-on-conflict: pull --rebase + push, up to 3 attempts
+          for i in 1 2 3; do
+            if git push origin HEAD; then
+              exit 0
+            fi
+            echo "Push attempt $i failed; rebasing"
+            git pull --rebase origin "$(git rev-parse --abbrev-ref HEAD)" || true
+          done
+          exit 1
