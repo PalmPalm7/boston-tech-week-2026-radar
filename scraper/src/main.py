@@ -48,6 +48,19 @@ def _setup_logging() -> None:
 log = logging.getLogger("scraper")
 
 
+def _env_int(name: str, default: int) -> int:
+    """Parse an int env var, treating unset/empty/whitespace as the default.
+
+    os.environ.get's fallback only applies when the key is absent; a present-but-
+    empty value (e.g. SCRAPER_MAX_EVENTS="" from a workflow input default) would
+    otherwise reach int("") and raise ValueError.
+    """
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return default
+    return int(raw)
+
+
 def _load_previous(path: Path) -> dict[str, Event]:
     """Load prior events from data/events.json keyed by id, for history continuity."""
     if not path.exists():
@@ -84,8 +97,8 @@ async def run() -> int:
     _setup_logging()
     output = Path(os.environ.get("SCRAPER_OUTPUT") or DEFAULT_OUTPUT)
     snapshots_dir = Path(os.environ.get("SCRAPER_SNAPSHOTS") or DEFAULT_SNAPSHOTS)
-    concurrency = int(os.environ.get("SCRAPER_CONCURRENCY", "4"))
-    max_events = int(os.environ.get("SCRAPER_MAX_EVENTS", "0")) or None
+    concurrency = _env_int("SCRAPER_CONCURRENCY", 4)
+    max_events = _env_int("SCRAPER_MAX_EVENTS", 0) or None
 
     output.parent.mkdir(parents=True, exist_ok=True)
     snapshots_dir.mkdir(parents=True, exist_ok=True)
