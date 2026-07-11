@@ -1,0 +1,214 @@
+{
+  "generated_at": "2026-05-21T12:00:00Z",
+  "source": "https://www.tech-week.com/calendar/boston",
+  "event_count": 6,
+  "events": [
+    {
+      "id": "seed-ugly-talk-open-mic",
+      "title": "UGLY TALK: Boston Tech Founder Open Mic + Mixer",
+      "description": "An open-mic style mixer where Boston founders share their messiest startup stories — failed pivots, near-bankruptcies, co-founder breakups. Hosted by Venture Lane. Curated audience of founders, operators, and a handful of seed-stage investors. Limited to 120 attendees.",
+      "url": "https://partiful.com/e/seed-ugly-talk",
+      "platform": "partiful",
+      "tech_week_url": "https://www.tech-week.com/calendar/boston/ugly-talk-open-mic",
+      "start": "2026-05-26T22:00:00Z",
+      "end": "2026-05-27T00:00:00Z",
+      "timezone": "America/New_York",
+      "venue": { "name": "Venture Lane", "address": "10 Post Office Sq, Boston", "neighborhood": "Downtown" },
+      "hosts": [
+        { "name": "Venture Lane", "affiliation": "Boston startup hub", "linkedin_url": "https://www.linkedin.com/company/venture-lane", "linkedin_followers": 8400 }
+      ],
+      "tags": ["Founder", "Networking", "Open Mic"],
+      "filters": ["Mixer", "Founder-only"],
+      "rsvps": { "going": 96, "interested": 31, "waitlist": 0, "capacity": 120 },
+      "scoring": {
+        "heat": 81.5,
+        "scarcity": 58.0,
+        "composite": 69.8,
+        "breakdown": {
+          "capacity_pressure": 0.8,
+          "rsvp_velocity": 0.42,
+          "host_prominence": 0.5,
+          "backer_signal": 0.0,
+          "exclusivity_language": 0.7,
+          "llm_qualitative": 0.55
+        },
+        "rationale": "Curated founder-only mixer at a respected Boston hub; capacity filling fast."
+      },
+      "history": [],
+      "fetched_at": "2026-05-21T12:00:00Z"
+    },
+    {
+      "id": "seed-a16z-kickoff",
+      "title": "Boston Tech Week Kickoff — Hosted by a16z",
+      "description": "The official kickoff party for Boston Tech Week 2026, hosted by Andreessen Horowitz. Featuring keynote remarks from Marc Andreessen and a panel with Boston-based GPs. Application required. Strictly limited to 250 attendees.",
+      "url": "https://partiful.com/e/a16z-boston-kickoff",
+      "platform": "partiful",
+      "tech_week_url": "https://www.tech-week.com/calendar/boston/a16z-kickoff",
+      "start": "2026-05-26T23:30:00Z",
+      "end": "2026-05-27T03:00:00Z",
+      "timezone": "America/New_York",
+      "venue": { "name": "Encore Boston Harbor", "address": "1 Broadway, Everett", "neighborhood": "Everett" },
+      "hosts": [
+        { "name": "Marc Andreessen", "affiliation": "a16z", "title": "Co-founder & GP", "linkedin_url": "https://www.linkedin.com/in/mandreessen", "linkedin_followers": 1240000 },
+        { "name": "Andreessen Horowitz", "affiliation": "Venture firm", "linkedin_url": "https://www.linkedin.com/company/andreessen-horowitz", "linkedin_followers": 980000 }
+      ],
+      "tags": ["Kickoff", "VC", "Networking"],
+      "filters": ["Application Required", "Tier-1 VC"],
+      "rsvps": { "going": 247, "interested": 1300, "waitlist": 1840, "capacity": 250 },
+      "scoring": {
+        "heat": 98.2,
+        "scarcity": 96.5,
+        "composite": 97.4,
+        "breakdown": {
+          "capacity_pressure": 0.99,
+          "rsvp_velocity": 0.78,
+          "host_prominence": 0.91,
+          "backer_signal": 1.0,
+          "exclusivity_language": 0.9,
+          "llm_qualitative": 0.95
+        },
+        "rationale": "Tier-1 VC host, founder keynote, application gate, 1.8k-deep waitlist."
+      },
+      "history": [],
+      "fetched_at": "2026-05-21T12:00:00Z"
+    },
+    {
+      "id": "seed-ai-bio-hackathon",
+      "title": "AI x Bio Hackathon @ MIT CSAIL",
+      "description": "A weekend hackathon at MIT CSAIL bringing together AI engineers, clinicians, and biotech researchers. Short talks from Flagship Pioneering, Moderna ML team, and OpenAI's healthcare lead. Build sessions with sponsored compute from Anthropic and NVIDIA.",
+      "url": "https://lu.ma/ai-bio-hack-2026",
+      "platform": "luma",
+      "tech_week_url": "https://www.tech-week.com/calendar/boston/ai-bio-hackathon",
+      "start": "2026-05-30T13:00:00Z",
+      "end": "2026-05-31T22:00:00Z",
+      "timezone": "America/New_York",
+      "venue": { "name": "MIT CSAIL", "address": "32 Vassar St, Cambridge", "neighborhood": "Kendall Square" },
+      "hosts": [
+        { "name": "Flagship Pioneering", "affiliation": "Biotech VC", "linkedin_url": "https://www.linkedin.com/company/flagship-pioneering", "linkedin_followers": 175000 },
+        { "name": "OpenAI Health", "affiliation": "OpenAI", "linkedin_followers": 1800000 }
+      ],
+      "tags": ["AI", "Biotech", "Hackathon", "Research"],
+      "filters": ["Application Required", "Research"],
+      "rsvps": { "going": 184, "interested": 420, "waitlist": 230, "capacity": 200 },
+      "scoring": {
+        "heat": 92.0,
+        "scarcity": 88.0,
+        "composite": 90.0,
+        "breakdown": {
+          "capacity_pressure": 0.92,
+          "rsvp_velocity": 0.55,
+          "host_prominence": 0.85,
+          "backer_signal": 0.92,
+          "exclusivity_language": 0.85,
+          "llm_qualitative": 0.88
+        },
+        "rationale": "OpenAI + Anthropic + NVIDIA backing at MIT CSAIL; near-cap with waitlist."
+      },
+      "history": [],
+      "fetched_at": "2026-05-21T12:00:00Z"
+    },
+    {
+      "id": "seed-build-speed-ai",
+      "title": "UGLY TALK: How to Actually Build at the Speed of AI",
+      "description": "Three Boston founders share their playbook for shipping at 10x with AI coding tools. Speakers from Cursor, Anthropic Apps team, and a stealth YC W26 startup. Casual format, Q&A heavy.",
+      "url": "https://partiful.com/e/build-speed-ai",
+      "platform": "partiful",
+      "tech_week_url": "https://www.tech-week.com/calendar/boston/build-speed-ai",
+      "start": "2026-05-29T18:00:00Z",
+      "end": "2026-05-29T20:00:00Z",
+      "timezone": "America/New_York",
+      "venue": { "name": "Havana Event Space", "address": "Cambridge, MA", "neighborhood": "Cambridge" },
+      "hosts": [
+        { "name": "Venture Lane", "affiliation": "Boston startup hub", "linkedin_followers": 8400 }
+      ],
+      "tags": ["AI", "Engineering", "Talk"],
+      "filters": ["Talk", "Open RSVP"],
+      "rsvps": { "going": 178, "interested": 240, "capacity": 200 },
+      "scoring": {
+        "heat": 85.0,
+        "scarcity": 72.0,
+        "composite": 78.5,
+        "breakdown": {
+          "capacity_pressure": 0.89,
+          "rsvp_velocity": 0.38,
+          "host_prominence": 0.45,
+          "backer_signal": 0.85,
+          "exclusivity_language": 0.3,
+          "llm_qualitative": 0.7
+        },
+        "rationale": "Cursor + Anthropic + YC speaker lineup with strong topical pull."
+      },
+      "history": [],
+      "fetched_at": "2026-05-21T12:00:00Z"
+    },
+    {
+      "id": "seed-robotics-night",
+      "title": "Robotics & Embodied AI Demo Night",
+      "description": "Live demos from 12 Boston-area robotics startups working on humanoids, surgical robotics, and industrial automation. Backed by General Catalyst and Lux Capital. Refreshments + structured demo viewings.",
+      "url": "https://lu.ma/robotics-demo-night",
+      "platform": "luma",
+      "tech_week_url": "https://www.tech-week.com/calendar/boston/robotics-night",
+      "start": "2026-05-28T23:00:00Z",
+      "end": "2026-05-29T02:00:00Z",
+      "timezone": "America/New_York",
+      "venue": { "name": "Roxbury Innovation Center", "neighborhood": "Roxbury" },
+      "hosts": [
+        { "name": "General Catalyst", "linkedin_followers": 410000 },
+        { "name": "Lux Capital", "linkedin_followers": 95000 }
+      ],
+      "tags": ["Robotics", "Hardware", "Demo"],
+      "filters": ["Demo Night"],
+      "rsvps": { "going": 142, "interested": 380, "capacity": 350 },
+      "scoring": {
+        "heat": 62.0,
+        "scarcity": 70.0,
+        "composite": 66.0,
+        "breakdown": {
+          "capacity_pressure": 0.41,
+          "rsvp_velocity": 0.25,
+          "host_prominence": 0.75,
+          "backer_signal": 0.85,
+          "exclusivity_language": 0.0,
+          "llm_qualitative": 0.65
+        },
+        "rationale": "Strong VC backing and broad demo lineup; lots of room still."
+      },
+      "history": [],
+      "fetched_at": "2026-05-21T12:00:00Z"
+    },
+    {
+      "id": "seed-coffee-walk",
+      "title": "Morning Coffee Walk — Charles River",
+      "description": "Casual morning walk + coffee along the Charles River. Open to all tech week attendees. No agenda, just conversation.",
+      "url": "https://partiful.com/e/coffee-walk-river",
+      "platform": "partiful",
+      "start": "2026-05-27T11:30:00Z",
+      "end": "2026-05-27T13:00:00Z",
+      "timezone": "America/New_York",
+      "venue": { "name": "Charles River Esplanade", "neighborhood": "Back Bay" },
+      "hosts": [
+        { "name": "Boston Founders Slack" }
+      ],
+      "tags": ["Networking", "Casual"],
+      "filters": ["Open RSVP"],
+      "rsvps": { "going": 38, "interested": 110, "capacity": null },
+      "scoring": {
+        "heat": 28.0,
+        "scarcity": 22.0,
+        "composite": 25.0,
+        "breakdown": {
+          "host_prominence": 0.1,
+          "backer_signal": 0.0,
+          "exclusivity_language": 0.0,
+          "llm_qualitative": 0.2
+        },
+        "rationale": "Open RSVP, casual format, modest signups."
+      },
+      "history": [],
+      "fetched_at": "2026-05-21T12:00:00Z"
+    }
+  ],
+  "all_tags": ["AI", "Biotech", "Casual", "Demo", "Engineering", "Founder", "Hackathon", "Hardware", "Kickoff", "Networking", "Open Mic", "Research", "Robotics", "Talk", "VC"],
+  "all_filters": ["Application Required", "Demo Night", "Founder-only", "Mixer", "Open RSVP", "Research", "Talk", "Tier-1 VC"],
+  "all_neighborhoods": ["Back Bay", "Cambridge", "Downtown", "Everett", "Kendall Square", "Roxbury"]
+}
